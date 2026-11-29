@@ -6,7 +6,7 @@
 
 ## 実行結果
 
-Python 3.13.5で47件の自動テストと8件の実験チェックが成功しました。具体的な数値、実行環境、図とCSVは `examples/verified_run/` に保存しています。GitHub Actionsの結果は公開後に別途確認してください。
+Python 3.13.5で47件の自動テストと8件の実験チェックが成功しました。具体的な数値、実行環境、図とCSVは `examples/verified_run/` に保存しています。GitHub Actionsの初回実行（#1）も2026年11月29日に成功しました（[コミット cc7cbe5](https://github.com/oyakogakushu-code/computational-math-portfolio/commit/cc7cbe5f1d1fd032068a745a48f289c0c8394ab1)、34秒、実験成果物1件）。上記の具体的な数値は同梱のローカル実行結果です。リモート実行の個別数値までは照合していません。
 
 ## 面接で説明すべきポイント
 
