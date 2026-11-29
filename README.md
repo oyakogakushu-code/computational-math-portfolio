@@ -8,7 +8,7 @@ The project connects mathematical specifications to executable Python workflows.
 
 ## Verification snapshot
 
-The bundled [verified run](examples/verified_run/report.json) was generated in an execution environment with Python 3.13.5 on 2026-11-29. **47 pytest cases passed; 8 numerical/symbolic acceptance checks passed.** GitHub Actions is configured but must be confirmed separately after publication. No remote CI success is claimed here.
+The bundled [verified run](examples/verified_run/report.json) was generated in an execution environment with Python 3.13.5 on 2026-11-29. **47 pytest cases passed; 8 numerical/symbolic acceptance checks passed.** GitHub Actions **run #1 passed** on 2026-11-29 for [commit `cc7cbe5`](https://github.com/oyakogakushu-code/computational-math-portfolio/commit/cc7cbe5f1d1fd032068a745a48f289c0c8394ab1) (34 seconds, with one generated experiment artifact). The workflow runs the test suite and the CLI acceptance checks. The numerical values below are from the bundled local run; the remote run status was confirmed in the Actions summary.
 
 | Experiment | Independent validation | Measured result |
 |---|---|---|
