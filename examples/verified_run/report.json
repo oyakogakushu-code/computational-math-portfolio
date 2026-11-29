@@ -1,0 +1,167 @@
+{
+  "environment": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sympy": "1.14.0",
+    "matplotlib": "3.10.8"
+  },
+  "checks": {
+    "logistic_interval": true,
+    "lyapunov_benchmarks": true,
+    "lorenz_short_time_refinement": true,
+    "bisection": true,
+    "convergence": true,
+    "optimization": true,
+    "probability_exact": true,
+    "symbolic": true
+  },
+  "logistic": {
+    "initial_states": [
+      0.4,
+      0.4001
+    ],
+    "r": 3.9,
+    "lyapunov_estimates": {
+      "2.8": -0.22314355131421015,
+      "3.2": -0.9162907318741625,
+      "3.9": 0.4945274881961861,
+      "4.0": 0.6931755776642691
+    },
+    "r4_reference_ln2": 0.6931471805599453,
+    "sweep_parameters": 750,
+    "retained_per_parameter": 100,
+    "burn_in": 1000
+  },
+  "lorenz": {
+    "parameters": {
+      "sigma": 10,
+      "rho": 28,
+      "beta": 2.6666666666666665
+    },
+    "initial_states": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1.000001,
+        1,
+        1
+      ]
+    ],
+    "sampled_crossing_distance_1": 25.2,
+    "short_time_refinement_max_difference": 8.157548474299273e-08,
+    "note": "Finite-time trajectories and sampled crossing, not a validated long-term forecast."
+  },
+  "numerics": {
+    "bisection_sqrt2": {
+      "root": 1.4142135623724243,
+      "error_bound": 9.094947017729282e-13,
+      "residual": 1.8969270598745425e-12,
+      "iterations": 40
+    },
+    "analytic_sqrt2": 1.4142135623730951,
+    "convergence": [
+      {
+        "steps": 8,
+        "h": 0.125,
+        "euler_error": 0.024270525365625684,
+        "rk4_error": 8.307505093840817e-07
+      },
+      {
+        "steps": 16,
+        "h": 0.0625,
+        "euler_error": 0.01180531071964952,
+        "rk4_error": 4.9281128622347126e-08,
+        "euler_order": 1.0397693234777932,
+        "rk4_order": 4.075308070808377
+      },
+      {
+        "steps": 32,
+        "h": 0.03125,
+        "euler_error": 0.005824151915125697,
+        "rk4_error": 3.000808712627645e-09,
+        "euler_order": 1.0193161223839076,
+        "rk4_order": 4.037612034611561
+      },
+      {
+        "steps": 64,
+        "h": 0.015625,
+        "euler_error": 0.002892916927534961,
+        "rk4_error": 1.8512291699579464e-10,
+        "euler_order": 1.0095230910767714,
+        "rk4_order": 4.018795949372588
+      }
+    ],
+    "analytic_ode_target": 0.36787944117144233
+  },
+  "optimization": {
+    "x": [
+      2.999999999999999,
+      0.0,
+      2.6645352591003757e-15,
+      1.9999999999999984
+    ],
+    "reference": [
+      3.0,
+      0.0,
+      0.0,
+      2.0
+    ],
+    "objective": 3.500000000000008,
+    "equality_residual": 0.0,
+    "minimum_coordinate": 0.0,
+    "reference_max_error": 2.6645352591003757e-15,
+    "kkt_residual": 7.993605777301133e-15,
+    "solver_status": "Optimization terminated successfully"
+  },
+  "probability": {
+    "trials": 100000,
+    "seed": 20261129,
+    "hits": 16564,
+    "exact": "1/6",
+    "estimate": 0.16564,
+    "absolute_error": 0.001026666666666648,
+    "theoretical_standard_error": 0.0011785113019775792,
+    "wilson_95_interval": [
+      0.16334871981899343,
+      0.1679569677976531
+    ],
+    "distribution": {
+      "2": "1/36",
+      "3": "1/18",
+      "4": "1/12",
+      "5": "1/9",
+      "6": "5/36",
+      "7": "1/6",
+      "8": "5/36",
+      "9": "1/9",
+      "10": "1/12",
+      "11": "1/18",
+      "12": "1/36"
+    }
+  },
+  "symbolic": {
+    "checks": {
+      "cauchy_schwarz_certificate": true,
+      "square_bound_certificate": true,
+      "nonzero_parameter_fixed_point": true,
+      "zero_parameter_residual_is_minus_x": true
+    },
+    "fixed_point_residual": "-x*(r*x - r + 1)",
+    "fixed_points": {
+      "r_nonzero": [
+        "0",
+        "1 - 1/r"
+      ],
+      "r_zero": [
+        "0"
+      ]
+    },
+    "derivative": "-r*x + r*(1 - x)",
+    "nonzero_fixed_point_derivative": "2 - r"
+  },
+  "all_checks_passed": true
+}

@@ -1,0 +1,6 @@
+# Direct dependency versions used in the verified run; not a transitive lockfile.
+numpy==2.3.5
+scipy==1.17.0
+sympy==1.14.0
+matplotlib==3.10.8
+pytest==9.0.2
