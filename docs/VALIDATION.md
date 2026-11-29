@@ -23,5 +23,5 @@ Project-specific definitions take precedence. A successful test suite is evidenc
 - Environment: see `examples/verified_run/report.json`.
 - pytest: 47 passed.
 - CLI: 8 acceptance checks passed, JSON generated with strict finite serialization.
-- CI: workflow configured; remote execution not verified at the time this package was prepared.
+- CI: GitHub Actions run #1 succeeded on 2026-11-29 for [commit `cc7cbe5`](https://github.com/oyakogakushu-code/computational-math-portfolio/commit/cc7cbe5f1d1fd032068a745a48f289c0c8394ab1); the workflow ran pytest and the CLI, and uploaded the validated-experiments artifact. The Actions summary confirms success; the full remote numerical report has not been independently compared with the bundled local report.
 - Remaining limitations: no rigorous chaos proof, no guaranteed prediction accuracy, no verified earthquake forecasting, no fully locked transitive environment, no external peer review. Owner's independent implementation and personal review are not established by these results.
